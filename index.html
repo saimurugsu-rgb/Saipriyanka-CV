@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M. Saipriyanka | Executive Portfolio</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Outfit:wght@200;400;600&display=swap');
+
+        :root {
+            --bg: #0a0a0b;
+            --card: #141417;
+            --accent: #d4af37; /* Gold Accent */
+            --text: #ffffff;
+            --border: rgba(212, 175, 55, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: auto auto auto;
+            gap: 20px;
+        }
+
+        /* --- Bento Box Panels --- */
+        .panel {
+            background: var(--card);
+            border: 1px solid var(--border);
+            padding: 40px;
+            border-radius: 32px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+
+        .panel:hover {
+            border-color: var(--accent);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.1);
+        }
+
+        /* Header Panel */
+        .header-panel {
+            grid-column: span 2;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .header-panel h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 3.5rem;
+            line-height: 1;
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+
+        .header-panel p {
+            font-size: 1.2rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            opacity: 0.7;
+        }
+
+        /* Contact Panel */
+        .contact-panel {
+            grid-column: span 1;
+            background: linear-gradient(145deg, #1a1a1e, #141417);
+        }
+
+        .contact-panel h3 {
+            color: var(--accent);
+            margin-bottom: 20px;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .contact-link {
+            display: block;
+            color: var(--text);
+            text-decoration: none;
+            margin-bottom: 15px;
+            font-weight: 200;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+
+        .contact-link:hover { color: var(--accent); }
+
+        /* Project Panel (The Star) */
+        .project-panel {
+            grid-column: span 3;
+            border: 1px solid var(--accent);
+            background: radial-gradient(circle at top right, #1c1c21, #141417);
+        }
+
+        .project-label {
+            background: var(--accent);
+            color: #000;
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .project-panel h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .feature-list {
+            list-style: none;
+        }
+
+        .feature-list li {
+            margin-bottom: 15px;
+            padding-left: 20px;
+            position: relative;
+            font-weight: 200;
+        }
+
+        .feature-list li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+        }
+
+        /* Info Panels */
+        .info-panel {
+            grid-column: span 1;
+        }
+
+        .info-panel h4 {
+            color: var(--accent);
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .info-panel p {
+            font-weight: 200;
+            opacity: 0.8;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .container { grid-template-columns: 1fr; }
+            .header-panel, .contact-panel, .project-panel, .info-panel { grid-column: span 1; }
+            .project-grid { grid-template-columns: 1fr; }
+            .header-panel h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="panel header-panel">
+            <h1>Murugesh Saipriyanka</h1>
+            <p>Software Engineering Student | Hardware Specialist</p>
+        </div>
+
+        <div class="panel contact-panel">
+            <h3>Digital Gateway</h3>
+            <a href="mailto:saimurugsu@gmail.com" class="contact-link">saimurugsu@gmail.com</a>
+            <a href="tel:+94442321672" class="contact-link">+94 442 321 672</a>
+            <p style="font-weight: 200; opacity: 0.6;">Point Pedro, Sri Lanka.</p>
+        </div>
+
+        <div class="panel project-panel">
+            <span class="project-label">Flagship Project</span>
+            <h2>Student Mark Management System</h2>
+            
+            <div class="project-grid">
+                <div>
+                    <p style="font-weight: 200; font-size: 1.2rem; margin-bottom: 20px;">
+                        A specialized digital infrastructure designed for educators to record, organize, and calculate academic results with precision.
+                    </p>
+                    <div style="display: flex; gap: 10px;">
+                        <span style="border: 1px solid var(--accent); padding: 5px 15px; border-radius: 50px; font-size: 0.8rem;">Database Design</span>
+                        <span style="border: 1px solid var(--accent); padding: 5px 15px; border-radius: 50px; font-size: 0.8rem;">HTML5 / CSS3</span>
+                    </div>
+                </div>
+                <ul class="feature-list">
+                    <li>Centralized Student Academic Records</li>
+                    <li>Dynamic Subject Integration (Tamil, Science, Maths)</li>
+                    <li>Automated Grade Calculation & Data Entry</li>
+                    <li>Performance-Based Report Generation</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="panel info-panel">
+            <h4>Education</h4>
+            <p>Born in 2001. Successfully completed ICT Level 4 in Hardware & Networking. Currently advancing skills in ICT Level 5 Software Development.</p>
+        </div>
+
+        <div class="panel info-panel">
+            <h4>Core Skills</h4>
+            <p>Expertise in Infrastructure setup, relational database structures, and building efficient UI for management systems.</p>
+        </div>
+
+        <div class="panel info-panel">
+            <h4>Career Vision</h4>
+            <p>Committed to developing robust software solutions that solve real-world organizational challenges through clean code and modern design.</p>
+        </div>
+    </div>
+
+</body>
+</html>
